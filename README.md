@@ -1,27 +1,19 @@
+
+
 <p align="center">
-  <img src="Images/Healthcare Data Analysis Overview.png" alt="Healthcare Data Analysis Banner" width="800">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Stethoscope.png" alt="Stethoscope" width="100" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Medical%20Symbol.png" alt="Medical Symbol" width="100" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Pill.png" alt="Pill" width="100" />
 </p>
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=2E86AB&center=true&vCenter=true&width=600&lines=Healthcare+Data+Analysis;Interactive+Dashboards;Python+%2B+Power+BI;55%2C000%2B+Patient+Records" alt="Typing SVG" />
-</h1>
+<h1 align="center">🏥 Healthcare Data Analysis & Reporting 📊</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2E86AB&center=true&vCenter=true&width=600&lines=Healthcare+Analytics+Solution;Python+EDA+%2B+Power+BI;55%2C000%2B+Patient+Records;Interactive+Dashboards;Data-Driven+Healthcare+Insights" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <strong>🩺 End-to-end healthcare analytics solution combining Python EDA with interactive Power BI dashboards 📊</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PowerBI-Interactive-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Complete-success?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License">
-  <img src="https://img.shields.io/badge/Records-55K+-orange?style=for-the-badge" alt="Records">
 </p>
 
 <p align="center">
@@ -36,22 +28,26 @@
 
 ## ⚡ Quick Start
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="80" />
+</p>
+
 <table>
 <tr>
 <td width="33%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/download.png" width="50"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Package.png" alt="Download" width="50"/><br/>
   <strong>1. Download</strong><br/>
   <sub>Clone the repository</sub><br/>
   <code>git clone [repo-url]</code>
 </td>
 <td width="33%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/python.png" width="50"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" alt="Install" width="50"/><br/>
   <strong>2. Install</strong><br/>
   <sub>Setup dependencies</sub><br/>
   <code>pip install -r requirements.txt</code>
 </td>
 <td width="33%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/rocket.png" width="50"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Explore" width="50"/><br/>
   <strong>3. Explore</strong><br/>
   <sub>Open notebooks & dashboards</sub><br/>
   <code>jupyter notebook</code>
@@ -61,20 +57,10 @@
 
 ---
 
-## � Projeect Statistics
+## 📊 Project Statistics
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Patient_Records-55K+-2E86AB?style=for-the-badge&logo=database&logoColor=white" alt="Records"/>
-  <img src="https://img.shields.io/badge/Hospitals-39K+-4CAF50?style=for-the-badge&logo=hospital&logoColor=white" alt="Hospitals"/>
-  <img src="https://img.shields.io/badge/Doctors-40K+-FF9800?style=for-the-badge&logo=stethoscope&logoColor=white" alt="Doctors"/>
-  <img src="https://img.shields.io/badge/Dashboards-7-F44336?style=for-the-badge&logo=powerbi&logoColor=white" alt="Dashboards"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python_Code-1500+_lines-blue?style=flat-square" alt="Code"/>
-  <img src="https://img.shields.io/badge/Visualizations-50+-green?style=flat-square" alt="Viz"/>
-  <img src="https://img.shields.io/badge/DAX_Measures-30+-orange?style=flat-square" alt="DAX"/>
-  <img src="https://img.shields.io/badge/Analysis_Time-200+_hours-red?style=flat-square" alt="Time"/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Statistics" width="80" />
 </p>
 
 ---
@@ -97,7 +83,7 @@
 ## 🎯 Overview
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" alt="Analysis" width="100" />
 </p>
 
 This project provides a comprehensive analysis of healthcare data covering **55,000+ patient records** across multiple hospitals. The analysis combines:
@@ -105,22 +91,22 @@ This project provides a comprehensive analysis of healthcare data covering **55,
 <table>
 <tr>
 <td width="25%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/data-cleaning.png" width="60"/><br/>
+  <br/>
   <strong>Data Cleaning</strong><br/>
   <sub>Merging & Standardizing</sub>
 </td>
 <td width="25%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/analytics.png" width="60"/><br/>
+  <br/>
   <strong>EDA</strong><br/>
   <sub>Statistical Analysis</sub>
 </td>
 <td width="25%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/dashboard.png" width="60"/><br/>
+  <br/>
   <strong>Dashboards</strong><br/>
   <sub>Interactive Visualizations</sub>
 </td>
 <td width="25%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/light-on.png" width="60"/><br/>
+  <br/>
   <strong>Insights</strong><br/>
   <sub>Data-Driven Decisions</sub>
 </td>
@@ -131,9 +117,9 @@ This project provides a comprehensive analysis of healthcare data covering **55,
 
 <p align="center">
   <a href="PowerBI/Power_BI_Demo.mp4">
-    <img src="Dashboard Images/HealthCare_Dashboard-images-0.jpg" alt="Watch Demo" width="700">
+    
     <br/>
-    <img src="https://img.shields.io/badge/▶️_Watch_Full_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Demo">
+    
   </a>
 </p>
 
@@ -142,7 +128,7 @@ This project provides a comprehensive analysis of healthcare data covering **55,
 ## 📊 Dataset
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Card%20File%20Box.png" alt="Dataset" width="100" />
 </p>
 
 The healthcare dataset consists of **4 interconnected tables**:
@@ -150,25 +136,25 @@ The healthcare dataset consists of **4 interconnected tables**:
 <table>
 <tr>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/96/000000/user-group-man-man.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Family.png" alt="Patients" width="60"/><br/>
   <strong>👥 Patients Details</strong><br/>
   <sub>54,944 records</sub><br/>
   <sub>Demographics & Blood Type</sub>
 </td>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/96/000000/hospital-3.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Hospital.png" alt="Hospital" width="60"/><br/>
   <strong>🏥 Hospital Details</strong><br/>
   <sub>39,876 records</sub><br/>
   <sub>Hospital Information</sub>
 </td>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/96/000000/doctor-male.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Health%20Worker.png" alt="Doctor" width="60"/><br/>
   <strong>👨‍⚕️ Doctor Details</strong><br/>
   <sub>40,341 records</sub><br/>
   <sub>Doctor Names & IDs</sub>
 </td>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/96/000000/medical-history.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Clipboard.png" alt="Records" width="60"/><br/>
   <strong>📋 Patients Data</strong><br/>
   <sub>55,500 records</sub><br/>
   <sub>Medical Records</sub>
@@ -222,23 +208,12 @@ The healthcare dataset consists of **4 interconnected tables**:
 </tr>
 </table>
 
-<p align="center">
-  <img src="Images/Healthcare_Dataset_Info.png" alt="Dataset Info" width="700">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Total_Records-55K+-blue?style=flat-square" alt="Records"/>
-  <img src="https://img.shields.io/badge/Tables-4-green?style=flat-square" alt="Tables"/>
-  <img src="https://img.shields.io/badge/Columns-18-orange?style=flat-square" alt="Columns"/>
-  <img src="https://img.shields.io/badge/Time_Period-2020--2024-red?style=flat-square" alt="Period"/>
-</p>
-
 ---
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,anaconda,vscode,git,github" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="100" />
 </p>
 
 <table>
@@ -246,12 +221,6 @@ The healthcare dataset consists of **4 interconnected tables**:
 <td align="center" width="50%">
 
 ### 🐍 Python Ecosystem
-<p align="center">
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/>
-</p>
 
 - 🐼 **pandas** - Data manipulation & cleaning
 - 🔢 **numpy** - Numerical computations
@@ -263,11 +232,6 @@ The healthcare dataset consists of **4 interconnected tables**:
 <td align="center" width="50%">
 
 ### 📊 Business Intelligence
-<p align="center">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="DAX"/>
-</p>
 
 - 📈 **Power BI Desktop** - Dashboard creation
 - 🧮 **DAX** - Calculated measures
@@ -283,7 +247,7 @@ The healthcare dataset consists of **4 interconnected tables**:
 ## 🔄 Project Workflow
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Linked%20Paperclips.png" alt="Workflow" width="100" />
 </p>
 
 ```mermaid
@@ -358,27 +322,15 @@ graph TD
 ## 🔬 Python EDA Process
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Test%20Tube.png" alt="Analysis" width="100" />
 </p>
 
 ### 1️⃣ Data Integration & Cleaning
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Step_1-Data_Merging-blue?style=for-the-badge" alt="Step 1">
-</p>
-
-<p align="center">
-  <img src="Images/Merged_df.png" alt="Merged DataFrame" width="700">
-</p>
 
 **Steps Performed:**
 - ✅ Merged 4 datasets using primary keys (P_ID, D_ID, H_ID)
 - ✅ Standardized text formatting (title case for names)
 - ✅ Validated referential integrity across tables
-
-<p align="center">
-  <img src="Images/Standardizing_df.png" alt="Standardizing Data" width="700">
-</p>
 
 ---
 
@@ -386,26 +338,10 @@ graph TD
 
 ### 2️⃣ Data Quality Assessment
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Step_2-Quality_Check-green?style=for-the-badge" alt="Step 2">
-</p>
-
-<p align="center">
-  <img src="Images/Data_Integrity.png" alt="Data Integrity Check" width="700">
-</p>
-
 **Quality Checks:**
 - 🔍 Identified missing values across all columns
 - 🔍 Detected and removed duplicate records
 - 🔍 Validated data types and formats
-
-<p align="center">
-  <img src="Images/Missing_Values.png" alt="Missing Values Analysis" width="700">
-</p>
-
-<p align="center">
-  <img src="Images/Duplicate_Records.png" alt="Duplicate Records" width="700">
-</p>
 
 ---
 
@@ -413,36 +349,16 @@ graph TD
 
 ### 3️⃣ Data Transformation
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Step_3-Transformation-orange?style=for-the-badge" alt="Step 3">
-</p>
-
-<p align="center">
-  <img src="Images/Converting_Datatypes.png" alt="Converting Datatypes" width="700">
-</p>
-
 **Transformations Applied:**
 - 📅 Converted date columns to datetime format
 - 🔢 Standardized numeric fields (billing amounts)
 - 🏷️ Mapped categorical values for consistency
-
-<p align="center">
-  <img src="Images/Mapping_Categorical_Values.png" alt="Mapping Categories" width="700">
-</p>
 
 ---
 
 ---
 
 ### 4️⃣ Feature Engineering
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Step_4-Feature_Engineering-purple?style=for-the-badge" alt="Step 4">
-</p>
-
-<p align="center">
-  <img src="Images/Derived_Columns.png" alt="Derived Columns" width="700">
-</p>
 
 **New Features Created:**
 - ⏱️ **Length of Stay** - Days between admission and discharge
@@ -456,18 +372,7 @@ graph TD
 
 ### 5️⃣ Exploratory Data Analysis
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Step_5-EDA-red?style=for-the-badge" alt="Step 5">
-</p>
-
-<p align="center">
-  <img src="Images/EDA.png" alt="EDA Overview" width="700">
-</p>
-
 #### 📊 Univariate Analysis
-<p align="center">
-  <img src="Images/Univariate.png" alt="Univariate Analysis" width="700">
-</p>
 
 - Distribution of patient ages
 - Medical condition frequencies
@@ -477,9 +382,6 @@ graph TD
 ---
 
 #### 📊 Bivariate Analysis
-<p align="center">
-  <img src="Images/Bivariate.png" alt="Bivariate Analysis" width="700">
-</p>
 
 - Age vs. Medical Condition
 - Gender vs. Admission Type
@@ -489,9 +391,6 @@ graph TD
 ---
 
 #### 📊 Multivariate Analysis
-<p align="center">
-  <img src="Images/Multivariate.png" alt="Multivariate Analysis" width="700">
-</p>
 
 - Complex relationships between multiple variables
 - Interaction effects analysis
@@ -500,9 +399,6 @@ graph TD
 ---
 
 #### 🔥 Correlation Analysis
-<p align="center">
-  <img src="Images/Correlation_Heatmap.png" alt="Correlation Heatmap" width="700">
-</p>
 
 **Key Correlations:**
 - Strong correlation between age and certain medical conditions
@@ -512,9 +408,6 @@ graph TD
 ---
 
 #### 📈 Distribution Analysis
-<p align="center">
-  <img src="Images/Distributions.png" alt="Distribution Plots" width="700">
-</p>
 
 - Age distribution across patient population
 - Billing amount distribution patterns
@@ -525,7 +418,7 @@ graph TD
 ## 💡 Key Insights
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Insights" width="100" />
 </p>
 
 <table>
@@ -600,28 +493,15 @@ graph TD
 </tr>
 </table>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=&show_icons=true&theme=radical&hide_title=true&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage&custom_title=Project%20Statistics&hide_border=true&bg_color=0D1117&text_color=FFFFFF&icon_color=2E86AB" width="495" alt="Stats">
-</p>
-
 ---
 
 ## 📊 Power BI Dashboards
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Interactive-Dashboards-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Dashboards">
-  <img src="https://img.shields.io/badge/5-Pages-blue?style=for-the-badge" alt="Pages">
-  <img src="https://img.shields.io/badge/Drill--Through-Enabled-success?style=for-the-badge" alt="Drill-through">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="Dashboards" width="100" />
 </p>
 
 ### 🏠 Overview Dashboard
-<p align="center">
-  <img src="Dashboard Images/HealthCare_Dashboard-images-0.jpg" alt="Overview Dashboard" width="800">
-</p>
 
 **Features:**
 - 📈 Total admissions and trends over time
@@ -632,9 +512,6 @@ graph TD
 ---
 
 ### 🩺 Medical Conditions Dashboard
-<p align="center">
-  <img src="Dashboard Images/HealthCare_Dashboard-images-1.jpg" alt="Medical Conditions" width="800">
-</p>
 
 **Features:**
 - 📋 Condition-wise patient distribution
@@ -645,9 +522,6 @@ graph TD
 ---
 
 ### 💳 Billing & Insurance Dashboard
-<p align="center">
-  <img src="Dashboard Images/HealthCare_Dashboard-images-2.jpg" alt="Billing & Insurance" width="800">
-</p>
 
 **Features:**
 - 💰 Billing trends and patterns
@@ -658,9 +532,6 @@ graph TD
 ---
 
 ### 👨‍⚕️ Doctor & Hospital Performance
-<p align="center">
-  <img src="Dashboard Images/HealthCare_Dashboard-images-3.jpg" alt="Doctor & Hospital" width="800">
-</p>
 
 **Features:**
 - 🏥 Hospital performance metrics
@@ -671,9 +542,6 @@ graph TD
 ---
 
 ### 📅 Time-Based Trends
-<p align="center">
-  <img src="Dashboard Images/HealthCare_Dashboard-images-4.jpg" alt="Time-Based Trends" width="800">
-</p>
 
 **Features:**
 - 📆 Year/Month/Day admission patterns
@@ -684,9 +552,6 @@ graph TD
 ---
 
 ### 🔍 Patient Details Drillthrough
-<p align="center">
-  <img src="Images/Patient_Details_Drilltrough.png" alt="Patient Drillthrough" width="800">
-</p>
 
 **Features:**
 - 👤 Individual patient records
@@ -702,31 +567,25 @@ graph TD
 <tr>
 <td width="50%">
   <p align="center">
-    <img src="Dashboard Images/HealthCare_Dashboard-images-5.jpg" alt="Dashboard View 5" width="100%">
+    
     <br/><sub><b>Additional Analytics View</b></sub>
   </p>
 </td>
 <td width="50%">
   <p align="center">
-    <img src="Dashboard Images/HealthCare_Dashboard-images-6.jpg" alt="Dashboard View 6" width="100%">
+    
     <br/><sub><b>Extended Metrics View</b></sub>
   </p>
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Total_Dashboard_Pages-7-blue?style=for-the-badge" alt="Pages"/>
-  <img src="https://img.shields.io/badge/Interactive_Visuals-50+-green?style=for-the-badge" alt="Visuals"/>
-  <img src="https://img.shields.io/badge/DAX_Measures-30+-orange?style=for-the-badge" alt="Measures"/>
-</p>
-
 ---
 
 ## 🚀 Installation & Setup
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Setup" width="100" />
 </p>
 
 ### 📋 Prerequisites
@@ -734,17 +593,17 @@ graph TD
 <table>
 <tr>
 <td align="center" width="33%">
-  <img src="https://img.icons8.com/color/96/000000/python.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" alt="Python" width="60"/><br/>
   <strong>Python 3.9+</strong><br/>
   <sub>Programming Language</sub>
 </td>
 <td align="center" width="33%">
-  <img src="https://img.icons8.com/color/96/000000/power-bi.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="Power BI" width="60"/><br/>
   <strong>Power BI Desktop</strong><br/>
   <sub>Dashboard Tool</sub>
 </td>
 <td align="center" width="33%">
-  <img src="https://img.icons8.com/color/96/000000/git.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/File%20Folder.png" alt="Git" width="60"/><br/>
   <strong>Git</strong><br/>
   <sub>Version Control</sub>
 </td>
@@ -784,37 +643,33 @@ jupyter lab Python/HealthCare_EDA.ipynb
 3. Explore interactive visualizations
 4. Use drill-through features for detailed analysis
 
-<p align="center">
-  <img src="https://img.shields.io/badge/✅-Setup_Complete-success?style=for-the-badge" alt="Setup Complete">
-</p>
-
 ---
 
 ## 🎯 Project Highlights
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="600">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bullseye.png" alt="Target" width="100" />
 </p>
 
 <table>
 <tr>
 <td width="25%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/checked.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" alt="Complete" width="60"/><br/>
   <strong>✅ Complete</strong><br/>
   <sub>End-to-end solution</sub>
 </td>
 <td width="25%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/speed.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" alt="Fast" width="60"/><br/>
   <strong>⚡ Fast</strong><br/>
   <sub>Optimized queries</sub>
 </td>
 <td width="25%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/graph.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="Visual" width="60"/><br/>
   <strong>📊 Visual</strong><br/>
   <sub>50+ charts</sub>
 </td>
 <td width="25%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/idea.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Insightful" width="60"/><br/>
   <strong>💡 Insightful</strong><br/>
   <sub>Actionable findings</sub>
 </td>
@@ -835,6 +690,10 @@ jupyter lab Python/HealthCare_EDA.ipynb
 ---
 
 ## 📁 Project Structure
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/File%20Folder.png" alt="Folder" width="100" />
+</p>
 
 ```
 Healthcare-Data-Analysis-Reporting-main/
@@ -887,7 +746,7 @@ Healthcare-Data-Analysis-Reporting-main/
 ## 🎓 Learning Outcomes
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" alt="Learning" width="100" />
 </p>
 
 <table>
@@ -938,7 +797,7 @@ Healthcare-Data-Analysis-Reporting-main/
 ## 🔮 Future Enhancements
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="100">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Crystal%20Ball.png" alt="Future" width="100" />
 </p>
 
 <table>
@@ -997,7 +856,7 @@ Healthcare-Data-Analysis-Reporting-main/
 ## 🤝 Contributing
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Contributing" width="100" />
 </p>
 
 Contributions are welcome! Here's how you can help:
@@ -1005,17 +864,17 @@ Contributions are welcome! Here's how you can help:
 <table>
 <tr>
 <td width="33%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/code-fork.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Fork%20and%20Knife.png" alt="Fork" width="60"/><br/>
   <strong>Fork the Repo</strong><br/>
   <sub>Create your own copy</sub>
 </td>
 <td width="33%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/code.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Memo.png" alt="Code" width="60"/><br/>
   <strong>Make Changes</strong><br/>
   <sub>Add features or fix bugs</sub>
 </td>
 <td width="33%" align="center">
-  <img src="https://img.icons8.com/fluency/96/000000/pull-request.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Inbox%20Tray.png" alt="Submit" width="60"/><br/>
   <strong>Submit PR</strong><br/>
   <sub>Share your improvements</sub>
 </td>
@@ -1035,7 +894,7 @@ Contributions are welcome! Here's how you can help:
 ## 📝 License
 
 <p align="center">
-  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License"/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Page%20with%20Curl.png" alt="License" width="100" />
 </p>
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -1051,7 +910,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 🙏 Acknowledgments
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" width="100">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Folded%20Hands.png" alt="Thanks" width="100" />
 </p>
 
 Special thanks to:
@@ -1064,6 +923,10 @@ Special thanks to:
 ---
 
 ## ❓ Frequently Asked Questions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Question%20Mark.png" alt="FAQ" width="100" />
+</p>
 
 <details>
 <summary><b>🔍 What is the data source for this project?</b></summary>
@@ -1137,7 +1000,7 @@ The Python EDA notebook takes approximately 5-10 minutes to run completely, depe
 ## 📚 Resources & References
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="100">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" alt="Resources" width="100" />
 </p>
 
 <table>
@@ -1180,46 +1043,42 @@ The Python EDA notebook takes approximately 5-10 minutes to run completely, depe
 ## 👨‍💻 Author
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="100">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Created%20by-Udit%20Kumar-2E86AB?style=for-the-badge&logo=github&logoColor=white" alt="Author">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Developer" width="100" />
 </p>
 
 <table align="center">
 <tr>
 <td align="center" width="100%">
-  <img src="https://img.icons8.com/fluency/96/000000/user-male-circle.png" width="100"/><br/>
-  <strong>Udit Kumar</strong><br/>
-  <sub>Data Analyst | Healthcare Analytics Enthusiast</sub><br/><br/>
+  <br/>
+  <strong>Healthcare Analytics Project</strong><br/>
+  <sub>Data Analysis | Interactive Dashboards | Healthcare Insights</sub><br/><br/>
   
-  <a href="mailto:uditgupta4034@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <a href="https://github.com/yourusername/Healthcare-Data-Analysis-Reporting">
+    
   </a>
-  <a href="https://www.linkedin.com/in/udit-kumar-b0489423a">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://github.com/yourusername/Healthcare-Data-Analysis-Reporting/issues">
+    
   </a>
-  <a href="https://github.com/yourusername">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <a href="https://github.com/yourusername/Healthcare-Data-Analysis-Reporting/pulls">
+    
   </a>
 </td>
 </tr>
 </table>
 
-### 🤝 Connect With Me
+### 🤝 Get Involved
 
 <p align="center">
-  <a href="mailto:uditgupta4034@gmail.com">
-    <img src="https://img.icons8.com/fluency/48/000000/gmail.png" width="40"/>
+  <a href="https://github.com/yourusername/Healthcare-Data-Analysis-Reporting">
+    
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/udit-kumar-b0489423a">
-    <img src="https://img.icons8.com/fluency/48/000000/linkedin.png" width="40"/>
+  <a href="https://github.com/yourusername/Healthcare-Data-Analysis-Reporting/issues">
+    
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/yourusername">
-    <img src="https://img.icons8.com/fluency/48/000000/github.png" width="40"/>
+  <a href="https://github.com/yourusername/Healthcare-Data-Analysis-Reporting/pulls">
+    
   </a>
 </p>
 
@@ -1228,23 +1087,23 @@ The Python EDA notebook takes approximately 5-10 minutes to run completely, depe
 ## 💬 Feedback & Support
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Speech%20Balloon.png" alt="Feedback" width="100" />
 </p>
 
 <table align="center">
 <tr>
 <td align="center" width="33%">
-  <img src="https://img.icons8.com/fluency/96/000000/star.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Star.png" alt="Star" width="60"/><br/>
   <strong>⭐ Star this repo</strong><br/>
   <sub>Show your support</sub>
 </td>
 <td align="center" width="33%">
-  <img src="https://img.icons8.com/fluency/96/000000/share.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Megaphone.png" alt="Share" width="60"/><br/>
   <strong>📢 Share</strong><br/>
   <sub>Spread the word</sub>
 </td>
 <td align="center" width="33%">
-  <img src="https://img.icons8.com/fluency/96/000000/feedback.png" width="60"/><br/>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Thought%20Balloon.png" alt="Feedback" width="60"/><br/>
   <strong>💬 Feedback</strong><br/>
   <sub>Let me know your thoughts</sub>
 </td>
@@ -1252,10 +1111,6 @@ The Python EDA notebook takes approximately 5-10 minutes to run completely, depe
 </table>
 
 ---
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
-</p>
 
 <h2 align="center">⭐ Show Your Support ⭐</h2>
 
@@ -1266,40 +1121,24 @@ The Python EDA notebook takes approximately 5-10 minutes to run completely, depe
 
 <p align="center">
   <a href="https://github.com/yourusername/Healthcare-Data-Analysis-Reporting/stargazers">
-    <img src="https://img.shields.io/github/stars/yourusername/Healthcare-Data-Analysis-Reporting?style=social" alt="Stars"/>
+    
   </a>
   <a href="https://github.com/yourusername/Healthcare-Data-Analysis-Reporting/network/members">
-    <img src="https://img.shields.io/github/forks/yourusername/Healthcare-Data-Analysis-Reporting?style=social" alt="Forks"/>
+    
   </a>
   <a href="https://github.com/yourusername/Healthcare-Data-Analysis-Reporting/watchers">
-    <img src="https://img.shields.io/github/watchers/yourusername/Healthcare-Data-Analysis-Reporting?style=social" alt="Watchers"/>
+    
   </a>
 </p>
 
 <p align="center">
-  <img src="https://forthebadge.com/images/badges/built-with-love.svg" alt="Built with Love"/>
-  <img src="https://forthebadge.com/images/badges/powered-by-coffee.svg" alt="Powered by Coffee"/>
-  <img src="https://forthebadge.com/images/badges/makes-people-smile.svg" alt="Makes People Smile"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Made_with-Python_🐍-blue?style=for-the-badge" alt="Python"/>
-  <img src="https://img.shields.io/badge/Powered_by-Power_BI_⚡-yellow?style=for-the-badge" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Built_with-❤️_&_☕-red?style=for-the-badge" alt="Love and Coffee"/>
-</p>
-
-<p align="center">
-  <sub>Made with ❤️ by <strong>Udit Kumar</strong></sub><br/>
+  <sub>Made with ❤️ by the Open Source Community</sub><br/>
   <sub>© 2024 Healthcare Data Analysis Project. All rights reserved.</sub>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=healthcare-analytics&label=Project+Views&color=2E86AB&style=for-the-badge" alt="Profile Views"/>
-</p>
-
-<p align="center">
   <a href="#top">
-    <img src="https://img.shields.io/badge/⬆️_Back_to_Top-2E86AB?style=for-the-badge" alt="Back to Top"/>
+    
   </a>
 </p>
 
